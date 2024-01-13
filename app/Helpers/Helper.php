@@ -438,45 +438,45 @@ if (!function_exists('userPermission')) {
 if (!function_exists('moduleStatusCheck')) {
     function moduleStatusCheck($module)
     {
-        try {
-            $all_module = session()->get('all_module');
-            $moduleStatus = true;
-
-            if (empty($all_module)) {
-                $all_module = [];
-                $modules = InfixModuleManager::select('name')->get();
-                foreach ($modules as $m) {
-                    $all_module[] = $m->name;
-                }
-
-                session()->put('all_module', $all_module);
-            }
-
-            $is_module_available = 'Modules/' . $module . '/Providers/' . $module . 'ServiceProvider.php';
-            if (file_exists($is_module_available)) {
-                $moduleStatus = Module::find($module)->isDisabled();
-            }
-
-            if (!in_array($module, $all_module) || $moduleStatus) {
-                return false;
-            }
-
-            $is_verify = Cache::rememberForever('module_' . $module, function () use ($module) {
-                return InfixModuleManager::where('name', $module)->first();
-            });
-
-            if (!$is_verify || !$is_verify->purchase_code) {
-                return false;
-            }
-
-            if ($module != 'Saas' && isSubscriptionEnabled() && in_array($module, planPermissions('modules') ?? [])) {
-                return isModuleForSchool($module);
-            }
+//        try {
+//            $all_module = session()->get('all_module');
+//            $moduleStatus = true;
+//
+//            if (empty($all_module)) {
+//                $all_module = [];
+//                $modules = InfixModuleManager::select('name')->get();
+//                foreach ($modules as $m) {
+//                    $all_module[] = $m->name;
+//                }
+//
+//                session()->put('all_module', $all_module);
+//            }
+//
+//            $is_module_available = 'Modules/' . $module . '/Providers/' . $module . 'ServiceProvider.php';
+//            if (file_exists($is_module_available)) {
+//                $moduleStatus = Module::find($module)->isDisabled();
+//            }
+//
+//            if (!in_array($module, $all_module) || $moduleStatus) {
+//                return false;
+//            }
+//
+//            $is_verify = Cache::rememberForever('module_' . $module, function () use ($module) {
+//                return InfixModuleManager::where('name', $module)->first();
+//            });
+//
+//            if (!$is_verify || !$is_verify->purchase_code) {
+//                return false;
+//            }
+//
+//            if ($module != 'Saas' && isSubscriptionEnabled() && in_array($module, planPermissions('modules') ?? [])) {
+//                return isModuleForSchool($module);
+//            }
 
             return true;
-        } catch (\Throwable $th) {
-            return false;
-        }
+//        } catch (\Throwable $th) {
+//            return false;
+//        }
     }
 }
 
