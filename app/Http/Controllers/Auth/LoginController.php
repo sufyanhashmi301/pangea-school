@@ -524,6 +524,7 @@ class LoginController extends Controller
     public function loginFormTwo()
     {
         $school = app('school');
+        dd($school);
         $data = [];
 
         $login_background = SmBackgroundSetting::where('school_id', $school->id)->where([['is_default', 1], ['title', 'Login Background']])->first();

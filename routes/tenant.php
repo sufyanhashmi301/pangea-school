@@ -10,14 +10,14 @@ Route::post('login', 'Auth\LoginController@login');
 
 Route::group(['middleware' => []], function () {
 
-    if (config('app.app_sync') and !session('domain')) {
-        Route::get('/', 'LandingController@index')->name('/');
-    } else {
-        if (moduleStatusCheck('Saas') == TRUE) {
-            Route::get('login', 'Auth\LoginController@loginFormTwo')->name('login');
-        }
-        Route::get('/', 'SmFrontendController@index')->name('/');
-    }
+//    if (config('app.app_sync') and !session('domain')) {
+//        Route::get('/', 'LandingController@index')->name('/');
+//    } else {
+//        if (moduleStatusCheck('Saas') == TRUE) {
+//            Route::get('login', 'Auth\LoginController@loginFormTwo')->name('login');
+//        }
+//        Route::get('/', 'SmFrontendController@index')->name('/');
+//    }
 
     Route::get('login', 'Auth\LoginController@loginFormTwo')->name('login');
     Route::get('/academic_years', 'HomeController@academicUpdate');
