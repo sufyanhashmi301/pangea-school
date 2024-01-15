@@ -26,7 +26,7 @@ class LandingController extends Controller
     }
     public function index()
     {
-       
+       dd('landing-index');
         try {
             return view('frontEnd.landing.index');
         } catch (\Exception $e) {

@@ -438,13 +438,15 @@ if (!function_exists('userPermission')) {
 if (!function_exists('moduleStatusCheck')) {
     function moduleStatusCheck($module)
     {
-//        try {
+        try {
 //            $all_module = session()->get('all_module');
+////            dd($all_module);
 //            $moduleStatus = true;
 //
 //            if (empty($all_module)) {
 //                $all_module = [];
 //                $modules = InfixModuleManager::select('name')->get();
+////                dd($modules);
 //                foreach ($modules as $m) {
 //                    $all_module[] = $m->name;
 //                }
@@ -474,9 +476,9 @@ if (!function_exists('moduleStatusCheck')) {
 //            }
 
             return true;
-//        } catch (\Throwable $th) {
-//            return false;
-//        }
+        } catch (\Throwable $th) {
+            return false;
+        }
     }
 }
 

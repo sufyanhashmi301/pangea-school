@@ -523,8 +523,9 @@ class LoginController extends Controller
 
     public function loginFormTwo()
     {
+        dd('dds');
         $school = app('school');
-        dd($school);
+//        dd($school);
         $data = [];
 
         $login_background = SmBackgroundSetting::where('school_id', $school->id)->where([['is_default', 1], ['title', 'Login Background']])->first();
@@ -550,7 +551,7 @@ class LoginController extends Controller
                 $data['schools'] = SmSchool::orderBy('school_name', 'asc')->take(5)->get()->except($school->id);
             }
         }
-
+//dd($data);
         return view('auth.loginCodeCanyon', $data);
 
     }
