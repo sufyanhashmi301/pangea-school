@@ -47,8 +47,8 @@ class LicenseRepository
             'DB_PASSWORD' => "",
         ]);
 
-        Storage::delete(['.access_code', '.account_email']);
-        Storage::put('.app_installed', '');
+//        Storage::delete(['.access_code', '.account_email']);
+//        Storage::put('.app_installed', '');
 
         if($goto = gv($response, 'goto')){
             return redirect($goto)->send();
