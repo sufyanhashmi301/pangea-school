@@ -27,6 +27,7 @@ class SpondonItServiceProvider extends ServiceProvider
      */
     public function boot()
     {
+//        dd('service');
         App::macro('isInstalled',function (){
             return  Storage::exists('.app_installed') &&  Storage::get('.app_installed');
         });

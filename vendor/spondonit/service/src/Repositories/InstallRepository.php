@@ -657,10 +657,10 @@ class InstallRepository
                 'DB_PASSWORD' => "",
             ]);
 
-//            Storage::delete(['.access_code', '.account_email']);
-//            Storage::put('.app_installed', '');
+            Storage::delete(['.access_code', '.account_email']);
+            Storage::put('.app_installed', '');
             Artisan::call('optimize:clear');
-//            Storage::put('.logout', true);
+            Storage::put('.logout', true);
         }
         return $response;
     }
