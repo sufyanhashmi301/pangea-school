@@ -1,22 +1,31 @@
-## About Infix Edu - The Ultimate Education Management System For School, Institute & Academy 
+Pangea School is a fully-featured school management platform designed to streamline administrative, academic, and operational workflows for schools. It serves administrators, teachers, students, and parents with an intuitive and secure interface.
 
-Managing various administrative tasks in one place is now quite easy and time savior with this INFIX and Give your valued time to your institute that will increase next generation productivity for our society.
+Key Features:
 
-VIDEO OVERVIEW 
-INFIX has all in one place. You’ll find everything what you are looking into education management system software.
+Student Management: Track enrollment, attendance, grades, and performance.
 
+Staff & HR Management: Manage staff profiles, payroll, attendance, and recruitment.
 
-## Tons of Features
-INFIX has all in one place. You’ll find everything what you are looking into education management system software.
+Library Management: Maintain books inventory, borrowing, and returns.
 
-## User Friendly Interface
-We care! User will never bothered in our real eye catchy user friendly UI & UX Interface design. 
+Transport & Dormitory: Bus routes, pick-ups, drop-offs, and dorm management.
 
-## Proper Documentation
-You know! Smart Idea always comes to well planners. And Our INFIX is Smart for its Well Documentation. 
+Homework & Exams: Assign homework, conduct online exams, and report grades.
 
+Fee Management: Handle invoices, payments, and receipts efficiently.
 
-## Powerful Support
-Explore in new support world! It’s now faster & quicker. You’ll find us on Support Ticket, Email, Skype, WhatsApp.
+Complaints & Requests: Track and manage student/parent complaints and suggestions.
 
+Reporting & Analytics: Generate detailed reports on performance, attendance, and finances.
 
+Theme & Customization: Flexible theme and dashboard settings for schools.
+
+Tech Stack: (if applicable, mention)
+
+Backend: PHP / Laravel
+
+Frontend: Blade Html
+
+Database: MySQL
+
+Version Control: Git (Bitbucket → GitHub)
