@@ -1,7 +1,7 @@
 
-## **4. Professional Project Description for Recruiters**
+## **4. Comprehensive School Management Software**
 
-**Project Name:** Pangea School – Comprehensive School Management Software
+**Project Name:** Pangea School
 
 **Overview:**
 Pangea School is a fully-featured school management platform designed to streamline administrative, academic, and operational workflows for schools. It serves administrators, teachers, students, and parents with an intuitive and secure interface.
@@ -18,7 +18,7 @@ Pangea School is a fully-featured school management platform designed to streaml
 * **Reporting & Analytics:** Generate detailed reports on performance, attendance, and finances.
 * **Theme & Customization:** Flexible theme and dashboard settings for schools.
 
-**Tech Stack:** *(if applicable, mention)*
+**Tech Stack:** 
 
 * Backend: PHP / Laravel
 * Frontend: Blade HTML
